@@ -1,0 +1,5 @@
+com\globalbooks\catalog\dao\BookDAOImpl.class
+com\globalbooks\catalog\CatalogService.class
+com\globalbooks\catalog\CatalogServiceImpl.class
+com\globalbooks\catalog\dao\BookDAO.class
+com\globalbooks\catalog\model\Book.class
